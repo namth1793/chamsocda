@@ -80,7 +80,7 @@ export default function Products() {
                         ? 'text-white border-primary'
                         : 'border-gray-100 text-gray-500 bg-white hover:border-primary hover:text-primary'
                     }`}
-                    style={c.active ? { background: '#E91E8C', borderColor: '#E91E8C' } : {}}>
+                    style={c.active ? { background: '#F8C8DC', borderColor: '#F8C8DC' } : {}}>
               {c.label}
             </button>
           ))}
@@ -103,7 +103,7 @@ export default function Products() {
       {loading ? (
         <div className="text-center py-24 text-gray-400">
           <div className="inline-block w-10 h-10 border-4 border-pink-100 border-t-primary rounded-full animate-spin mb-4"
-               style={{ borderTopColor: '#E91E8C' }}></div>
+               style={{ borderTopColor: '#F8C8DC' }}></div>
           <p className="text-sm font-medium">Đang tải sản phẩm...</p>
         </div>
       ) : data.products.length === 0 ? (
@@ -137,7 +137,7 @@ export default function Products() {
                             ? 'text-white'
                             : 'border-gray-100 text-gray-600 bg-white hover:border-primary hover:text-primary'
                         }`}
-                        style={n === page ? { background: '#E91E8C', borderColor: '#E91E8C' } : {}}>
+                        style={n === page ? { background: '#F8C8DC', borderColor: '#F8C8DC' } : {}}>
                   {n}
                 </button>
               ))}

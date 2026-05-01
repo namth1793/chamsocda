@@ -54,7 +54,7 @@ export default function Contact() {
 
         {/* Contact info */}
         <div className="rounded-3xl p-7 text-white relative overflow-hidden"
-             style={{ background: 'linear-gradient(145deg,#E91E8C 0%,#C2177A 50%,#8B5CF6 100%)' }}>
+             style={{ background: 'linear-gradient(145deg,#F8C8DC 0%,#F0A8C8 50%,#8B5CF6 100%)' }}>
           <div className="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-white/8" />
           <div className="absolute -right-4 -bottom-8 w-24 h-24 rounded-full bg-white/6" />
 
@@ -98,7 +98,7 @@ export default function Contact() {
           <form onSubmit={handleSubmit} className="space-y-4" noValidate>
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Họ và tên <span style={{ color: '#E91E8C' }}>*</span>
+                Họ và tên <span style={{ color: '#F8C8DC' }}>*</span>
               </label>
               <input type="text" value={form.fullname} onChange={e => set('fullname', e.target.value)}
                      placeholder="Nguyễn Văn A"
@@ -108,7 +108,7 @@ export default function Contact() {
 
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Email <span style={{ color: '#E91E8C' }}>*</span>
+                Email <span style={{ color: '#F8C8DC' }}>*</span>
               </label>
               <input type="email" value={form.email} onChange={e => set('email', e.target.value)}
                      placeholder="email@example.com"
@@ -118,7 +118,7 @@ export default function Contact() {
 
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Nội dung <span style={{ color: '#E91E8C' }}>*</span>
+                Nội dung <span style={{ color: '#F8C8DC' }}>*</span>
               </label>
               <textarea value={form.message} onChange={e => set('message', e.target.value)}
                         rows={5} placeholder="Bạn cần hỗ trợ về sản phẩm, đơn hàng, hay muốn được tư vấn loại da?"

@@ -4,7 +4,7 @@ import { api, fmt } from '../lib/api';
 import { useCart } from '../contexts/CartContext';
 import ProductCard from '../components/ProductCard';
 
-const ACCENT = '#E91E8C';
+const ACCENT = '#F8C8DC';
 
 export default function ProductDetail() {
   const { id }        = useParams();
@@ -177,7 +177,7 @@ export default function ProductDetail() {
         <div>
           <div className="section-title">
             <div className="w-10 h-10 rounded-2xl flex items-center justify-center text-lg"
-                 style={{ background: 'linear-gradient(135deg,#E91E8C,#FF6BB3)' }}>
+                 style={{ background: 'linear-gradient(135deg,#F8C8DC,#F0A8C8)' }}>
               <span style={{ filter: 'brightness(0) invert(1)' }}>💖</span>
             </div>
             Sản Phẩm Liên Quan

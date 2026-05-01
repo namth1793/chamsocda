@@ -19,7 +19,7 @@ export default function LeftMenu() {
     <div className="bg-white rounded-2xl p-4 mb-3.5 border border-gray-100"
          style={{ boxShadow: '0 2px 12px rgba(0,0,0,0.05)' }}>
       <h3 className="text-[11px] font-extrabold uppercase tracking-widest mb-3 pb-2.5 border-b border-gray-100"
-          style={{ color: '#E91E8C' }}>
+          style={{ color: '#F8C8DC' }}>
         {title}
       </h3>
       <ul className="space-y-0.5">{children}</ul>
@@ -32,7 +32,7 @@ export default function LeftMenu() {
         <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 transition-all ${
           active ? 'scale-125' : 'bg-gray-200'
         }`}
-              style={active ? { backgroundColor: '#E91E8C' } : {}}></span>
+              style={active ? { backgroundColor: '#F8C8DC' } : {}}></span>
         <span className="truncate">{children}</span>
       </Link>
     </li>

@@ -20,12 +20,12 @@ export default function ProductCard({ product: p }) {
         <div className="absolute top-2.5 left-2.5 flex flex-col gap-1">
           {p.is_new        === 1 && <span className="badge bg-emerald-500 text-white">MỚI</span>}
           {p.is_bestseller === 1 && <span className="badge bg-orange-500 text-white">HOT</span>}
-          {p.is_sale       === 1 && <span className="badge text-white" style={{ background: '#E91E8C' }}>SALE</span>}
+          {p.is_sale       === 1 && <span className="badge text-white" style={{ background: '#F8C8DC' }}>SALE</span>}
         </div>
 
         {savePct > 0 && (
           <div className="absolute top-2.5 right-2.5">
-            <span className="badge text-white font-extrabold" style={{ background: '#E91E8C' }}>
+            <span className="badge text-white font-extrabold" style={{ background: '#F8C8DC' }}>
               -{savePct}%
             </span>
           </div>
@@ -36,7 +36,7 @@ export default function ProductCard({ product: p }) {
           <button
             className="w-full bg-white font-bold text-sm py-2.5 rounded-xl
                        hover:bg-pink-50 transition-all flex items-center justify-center gap-2"
-            style={{ color: '#E91E8C' }}
+            style={{ color: '#F8C8DC' }}
             onClick={e => { e.stopPropagation(); addToCart(p, 1); }}
           >
             Thêm vào giỏ
@@ -51,7 +51,7 @@ export default function ProductCard({ product: p }) {
         )}
         <p className="text-sm font-semibold text-gray-800 leading-snug mb-2.5 line-clamp-2">{p.name}</p>
         <div className="flex items-center gap-2 flex-wrap">
-          <span className="text-base font-extrabold" style={{ color: '#E91E8C' }}>{fmt(effective)}</span>
+          <span className="text-base font-extrabold" style={{ color: '#F8C8DC' }}>{fmt(effective)}</span>
           {p.discount_price && (
             <span className="text-xs text-gray-400 line-through font-medium">{fmt(p.price)}</span>
           )}

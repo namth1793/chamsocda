@@ -185,7 +185,7 @@ export default function AdminProducts() {
         <div className="max-w-screen-xl mx-auto px-5 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-xl flex items-center justify-center text-lg"
-                 style={{ background: 'linear-gradient(135deg,#E91E8C,#8B5CF6)' }}>🌸</div>
+                 style={{ background: 'linear-gradient(135deg,#F8C8DC,#8B5CF6)' }}>🌸</div>
             <div>
               <h1 className="font-extrabold text-gray-800 text-base leading-tight">SkincareVN Admin</h1>
               <p className="text-xs text-gray-400 font-medium">Quản lý sản phẩm</p>
@@ -229,7 +229,7 @@ export default function AdminProducts() {
             </div>
             <button onClick={openCreate}
                     className="flex items-center gap-2 px-5 py-2.5 rounded-full font-bold text-sm text-white border-none cursor-pointer transition-all"
-                    style={{ background: 'linear-gradient(135deg,#E91E8C,#8B5CF6)', boxShadow: '0 4px 16px rgba(233,30,140,0.3)' }}
+                    style={{ background: 'linear-gradient(135deg,#F8C8DC,#8B5CF6)', boxShadow: '0 4px 16px rgba(233,30,140,0.3)' }}
                     onMouseOver={e => e.currentTarget.style.transform='translateY(-1px)'}
                     onMouseOut={e  => e.currentTarget.style.transform=''}>
               ➕ Thêm sản phẩm
@@ -243,7 +243,7 @@ export default function AdminProducts() {
           {loading ? (
             <div className="text-center py-20 text-gray-400">
               <div className="inline-block w-8 h-8 border-4 border-pink-100 rounded-full animate-spin mb-3"
-                   style={{ borderTopColor: '#E91E8C' }}></div>
+                   style={{ borderTopColor: '#F8C8DC' }}></div>
               <p className="text-sm font-medium">Đang tải...</p>
             </div>
           ) : products.length === 0 ? (
@@ -255,7 +255,7 @@ export default function AdminProducts() {
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
                 <thead>
-                  <tr style={{ background: 'linear-gradient(135deg,#E91E8C,#C2177A)' }}>
+                  <tr style={{ background: 'linear-gradient(135deg,#F8C8DC,#F0A8C8)' }}>
                     {['ID','Ảnh','Tên sản phẩm','Danh mục','Giá','Tồn kho','Nhãn','Thao tác'].map(h => (
                       <th key={h} className="px-4 py-3 text-left text-white text-xs font-extrabold uppercase tracking-wide whitespace-nowrap">
                         {h}
@@ -283,7 +283,7 @@ export default function AdminProducts() {
                         </span>
                       </td>
                       <td className="px-4 py-3 whitespace-nowrap">
-                        <p className="font-extrabold text-sm" style={{ color: '#E91E8C' }}>{fmt(p.discount_price || p.price)}</p>
+                        <p className="font-extrabold text-sm" style={{ color: '#F8C8DC' }}>{fmt(p.discount_price || p.price)}</p>
                         {p.discount_price && (
                           <p className="text-xs text-gray-400 line-through">{fmt(p.price)}</p>
                         )}
@@ -301,7 +301,7 @@ export default function AdminProducts() {
                         <div className="flex gap-1 flex-wrap">
                           {p.is_new        === 1 && <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700">MỚI</span>}
                           {p.is_bestseller === 1 && <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-orange-100 text-orange-700">HOT</span>}
-                          {p.is_sale       === 1 && <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-pink-100" style={{ color: '#E91E8C' }}>SALE</span>}
+                          {p.is_sale       === 1 && <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-pink-100" style={{ color: '#F8C8DC' }}>SALE</span>}
                         </div>
                       </td>
                       <td className="px-4 py-3 whitespace-nowrap">
@@ -338,7 +338,7 @@ export default function AdminProducts() {
               <button key={n} onClick={() => setPage(n)}
                       className="w-9 h-9 rounded-xl border-2 font-bold text-sm transition-all cursor-pointer"
                       style={n === page
-                        ? { background: '#E91E8C', borderColor: '#E91E8C', color: 'white' }
+                        ? { background: '#F8C8DC', borderColor: '#F8C8DC', color: 'white' }
                         : { background: 'white', borderColor: '#e5e7eb', color: '#374151' }}>
                 {n}
               </button>
@@ -397,7 +397,7 @@ export default function AdminProducts() {
                             disabled={uploading}
                             className="flex items-center gap-2 px-4 py-2.5 rounded-xl border-2 border-dashed text-sm font-semibold
                                        transition-all cursor-pointer bg-white w-full justify-center"
-                            style={{ borderColor: '#E91E8C', color: '#E91E8C' }}
+                            style={{ borderColor: '#F8C8DC', color: '#F8C8DC' }}
                             onMouseOver={e => !uploading && (e.currentTarget.style.background='#FFF0F7')}
                             onMouseOut={e  => (e.currentTarget.style.background='white')}>
                       {uploading ? '⏳ Đang upload...' : '📁 Chọn file ảnh (JPG, PNG, WebP, max 5MB)'}
@@ -416,13 +416,13 @@ export default function AdminProducts() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="col-span-2">
                   <label className="block text-sm font-bold text-gray-700 mb-1.5">
-                    Tên sản phẩm <span style={{ color: '#E91E8C' }}>*</span>
+                    Tên sản phẩm <span style={{ color: '#F8C8DC' }}>*</span>
                   </label>
                   <input value={form.name} onChange={e => set('name', e.target.value)}
                          placeholder="VD: CeraVe Hydrating Cleanser 236ml"
                          className="w-full px-4 py-2.5 border-2 rounded-xl text-sm outline-none font-medium transition-all"
                          style={{ borderColor: '#EDE0EA' }}
-                         onFocus={e => e.target.style.borderColor='#E91E8C'}
+                         onFocus={e => e.target.style.borderColor='#F8C8DC'}
                          onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
                 </div>
 
@@ -431,7 +431,7 @@ export default function AdminProducts() {
                   <select value={form.category_id} onChange={e => set('category_id', e.target.value)}
                           className="w-full px-4 py-2.5 border-2 rounded-xl text-sm outline-none font-medium transition-all bg-white"
                           style={{ borderColor: '#EDE0EA' }}
-                          onFocus={e => e.target.style.borderColor='#E91E8C'}
+                          onFocus={e => e.target.style.borderColor='#F8C8DC'}
                           onBlur={e  => e.target.style.borderColor='#EDE0EA'}>
                     <option value="">-- Chọn danh mục --</option>
                     {categories.map(c => (
@@ -445,19 +445,19 @@ export default function AdminProducts() {
                   <input type="number" min="0" value={form.stock} onChange={e => set('stock', e.target.value)}
                          className="w-full px-4 py-2.5 border-2 rounded-xl text-sm outline-none font-medium transition-all"
                          style={{ borderColor: '#EDE0EA' }}
-                         onFocus={e => e.target.style.borderColor='#E91E8C'}
+                         onFocus={e => e.target.style.borderColor='#F8C8DC'}
                          onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
                 </div>
 
                 <div>
                   <label className="block text-sm font-bold text-gray-700 mb-1.5">
-                    Giá gốc (đ) <span style={{ color: '#E91E8C' }}>*</span>
+                    Giá gốc (đ) <span style={{ color: '#F8C8DC' }}>*</span>
                   </label>
                   <input type="number" min="0" value={form.price} onChange={e => set('price', e.target.value)}
                          placeholder="280000"
                          className="w-full px-4 py-2.5 border-2 rounded-xl text-sm outline-none font-medium transition-all"
                          style={{ borderColor: '#EDE0EA' }}
-                         onFocus={e => e.target.style.borderColor='#E91E8C'}
+                         onFocus={e => e.target.style.borderColor='#F8C8DC'}
                          onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
                 </div>
 
@@ -467,7 +467,7 @@ export default function AdminProducts() {
                          placeholder="Để trống nếu không giảm"
                          className="w-full px-4 py-2.5 border-2 rounded-xl text-sm outline-none font-medium transition-all"
                          style={{ borderColor: '#EDE0EA' }}
-                         onFocus={e => e.target.style.borderColor='#E91E8C'}
+                         onFocus={e => e.target.style.borderColor='#F8C8DC'}
                          onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
                 </div>
               </div>
@@ -485,7 +485,7 @@ export default function AdminProducts() {
                             className="w-full px-4 py-2.5 border-2 rounded-xl text-sm outline-none font-medium
                                        transition-all resize-none"
                             style={{ borderColor: '#EDE0EA' }}
-                            onFocus={e => e.target.style.borderColor='#E91E8C'}
+                            onFocus={e => e.target.style.borderColor='#F8C8DC'}
                             onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
                 </div>
               ))}
@@ -497,7 +497,7 @@ export default function AdminProducts() {
                   {[
                     { key: 'is_new',        label: '✨ Hàng Mới',  color: '#059669' },
                     { key: 'is_bestseller', label: '🔥 Bán Chạy',  color: '#d97706' },
-                    { key: 'is_sale',       label: '🏷️ Đang Sale', color: '#E91E8C' },
+                    { key: 'is_sale',       label: '🏷️ Đang Sale', color: '#F8C8DC' },
                   ].map(({ key, label, color }) => (
                     <label key={key} className="flex items-center gap-2 cursor-pointer select-none">
                       <input type="checkbox" checked={form[key]} onChange={e => set(key, e.target.checked)}
@@ -517,7 +517,7 @@ export default function AdminProducts() {
                 </button>
                 <button type="submit" disabled={saving || uploading}
                         className="flex-1 py-3 rounded-full text-sm font-bold text-white border-none cursor-pointer transition-all"
-                        style={{ background: 'linear-gradient(135deg,#E91E8C,#8B5CF6)', boxShadow: '0 4px 16px rgba(233,30,140,0.3)' }}>
+                        style={{ background: 'linear-gradient(135deg,#F8C8DC,#8B5CF6)', boxShadow: '0 4px 16px rgba(233,30,140,0.3)' }}>
                   {saving ? '⏳ Đang lưu...' : editId ? '💾 Lưu thay đổi' : '➕ Tạo sản phẩm'}
                 </button>
               </div>

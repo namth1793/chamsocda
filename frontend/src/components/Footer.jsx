@@ -55,7 +55,7 @@ export default function Footer() {
         {/* Danh mục */}
         <div>
           <h4 className="text-white font-bold text-sm mb-5 flex items-center gap-2">
-            <span className="w-1 h-4 rounded-full" style={{ background: '#E91E8C' }}></span>
+            <span className="w-1 h-4 rounded-full" style={{ background: '#F8C8DC' }}></span>
             Danh Mục Sản Phẩm
           </h4>
           <ul className="space-y-2.5">
@@ -80,7 +80,7 @@ export default function Footer() {
         {/* Chính sách */}
         <div>
           <h4 className="text-white font-bold text-sm mb-5 flex items-center gap-2">
-            <span className="w-1 h-4 rounded-full" style={{ background: '#E91E8C' }}></span>
+            <span className="w-1 h-4 rounded-full" style={{ background: '#F8C8DC' }}></span>
             Chính Sách & Hỗ Trợ
           </h4>
           <ul className="space-y-2.5">
@@ -104,7 +104,7 @@ export default function Footer() {
         {/* Liên hệ */}
         <div>
           <h4 className="text-white font-bold text-sm mb-5 flex items-center gap-2">
-            <span className="w-1 h-4 rounded-full" style={{ background: '#E91E8C' }}></span>
+            <span className="w-1 h-4 rounded-full" style={{ background: '#F8C8DC' }}></span>
             Thông Tin Liên Hệ
           </h4>
           <div className="space-y-3">

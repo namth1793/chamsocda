@@ -40,7 +40,7 @@ export default function AdminLogin() {
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="w-16 h-16 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-4"
-               style={{ background: 'linear-gradient(135deg,#E91E8C,#8B5CF6)' }}>
+               style={{ background: 'linear-gradient(135deg,#F8C8DC,#8B5CF6)' }}>
             🌸
           </div>
           <h1 className="text-white text-2xl font-extrabold">SkincareVN Admin</h1>
@@ -66,7 +66,7 @@ export default function AdminLogin() {
                      autoFocus
                      className="w-full px-4 py-3 border-2 rounded-xl text-sm outline-none font-medium transition-all"
                      style={{ borderColor: '#EDE0EA' }}
-                     onFocus={e => e.target.style.borderColor='#E91E8C'}
+                     onFocus={e => e.target.style.borderColor='#F8C8DC'}
                      onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
             </div>
             <div>
@@ -78,13 +78,13 @@ export default function AdminLogin() {
                      placeholder="••••••••"
                      className="w-full px-4 py-3 border-2 rounded-xl text-sm outline-none font-medium transition-all"
                      style={{ borderColor: '#EDE0EA' }}
-                     onFocus={e => e.target.style.borderColor='#E91E8C'}
+                     onFocus={e => e.target.style.borderColor='#F8C8DC'}
                      onBlur={e  => e.target.style.borderColor='#EDE0EA'} />
             </div>
 
             <button type="submit" disabled={loading}
                     className="w-full py-3 rounded-full font-bold text-sm text-white border-none cursor-pointer transition-all mt-2"
-                    style={{ background: 'linear-gradient(135deg,#E91E8C,#8B5CF6)', boxShadow: '0 4px 18px rgba(233,30,140,0.3)' }}
+                    style={{ background: 'linear-gradient(135deg,#F8C8DC,#8B5CF6)', boxShadow: '0 4px 18px rgba(233,30,140,0.3)' }}
                     onMouseOver={e => !loading && (e.target.style.transform='translateY(-1px)')}
                     onMouseOut={e  => (e.target.style.transform='')}>
               {loading ? '⏳ Đang đăng nhập...' : '🔐 Đăng Nhập Admin'}

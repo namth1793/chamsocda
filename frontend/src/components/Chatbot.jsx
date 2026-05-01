@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 
-const BOT_GRADIENT = 'linear-gradient(135deg,#E91E8C,#8B5CF6)';
-const USER_GRADIENT = 'linear-gradient(135deg,#E91E8C,#FF6BB3)';
+const BOT_GRADIENT = 'linear-gradient(135deg,#F8C8DC,#8B5CF6)';
+const USER_GRADIENT = 'linear-gradient(135deg,#F8C8DC,#F0A8C8)';
 
 const KB = [
   { keys: ['xin chào','hello','hi','chào','hey'],
@@ -139,9 +139,9 @@ export default function Chatbot() {
                             <button key={j} onClick={() => send(q)}
                                     className="text-xs px-3 py-1.5 rounded-full border-2 bg-white font-semibold
                                                transition-all hover:text-white"
-                                    style={{ borderColor: '#E91E8C', color: '#E91E8C' }}
-                                    onMouseOver={e => { e.currentTarget.style.background='#E91E8C'; e.currentTarget.style.color='white'; }}
-                                    onMouseOut={e  => { e.currentTarget.style.background='white';   e.currentTarget.style.color='#E91E8C'; }}>
+                                    style={{ borderColor: '#F8C8DC', color: '#F8C8DC' }}
+                                    onMouseOver={e => { e.currentTarget.style.background='#F8C8DC'; e.currentTarget.style.color='white'; }}
+                                    onMouseOut={e  => { e.currentTarget.style.background='white';   e.currentTarget.style.color='#F8C8DC'; }}>
                               {q}
                             </button>
                           ))}
@@ -176,7 +176,7 @@ export default function Chatbot() {
                                " style={{ boxShadow: '0 2px 8px rgba(0,0,0,0.06)' }}>
                   {[0, 1, 2].map(i => (
                     <span key={i} className="w-2 h-2 rounded-full animate-bounce"
-                          style={{ background: '#E91E8C', animationDelay: `${i * 0.18}s` }}></span>
+                          style={{ background: '#F8C8DC', animationDelay: `${i * 0.18}s` }}></span>
                   ))}
                 </div>
               </div>
@@ -192,7 +192,7 @@ export default function Chatbot() {
                    className="flex-1 px-4 py-2.5 border-2 border-gray-100 rounded-full text-sm outline-none
                               font-medium transition-all"
                    style={{ color: '#1a1a2e' }}
-                   onFocus={e => e.target.style.borderColor='#E91E8C'}
+                   onFocus={e => e.target.style.borderColor='#F8C8DC'}
                    onBlur={e  => e.target.style.borderColor='#e5e7eb'} />
             <button onClick={() => send(input)}
                     className="w-10 h-10 rounded-xl text-white flex items-center justify-center flex-shrink-0

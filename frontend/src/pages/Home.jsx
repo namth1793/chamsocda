@@ -72,7 +72,7 @@ export default function Home() {
 
       {/* Hero */}
       <div className="relative rounded-3xl overflow-hidden mb-10 text-white"
-           style={{ background: 'linear-gradient(135deg,#F8C8DC 0%,#C2177A 40%,#8B5CF6 100%)', minHeight: 220 }}>
+           style={{ background: 'linear-gradient(135deg,#F8C8DC 0%,#F0A8C8 40%,#8B5CF6 100%)', minHeight: 220 }}>
         <div className="absolute -right-8 -top-8 w-44 h-44 rounded-full bg-white/8" />
         <div className="absolute -right-4 -bottom-8 w-32 h-32 rounded-full bg-white/6" />
         <div className="absolute right-24 top-8 w-20 h-20 rounded-full bg-white/5" />

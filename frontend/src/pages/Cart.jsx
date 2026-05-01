@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useCart } from '../contexts/CartContext';
 import { fmt } from '../lib/api';
 
-const ACCENT = '#E91E8C';
+const ACCENT = '#F8C8DC';
 
 export default function Cart() {
   const { items, cartTotal, shipping, grandTotal, updateQty, removeFromCart, clearCart } = useCart();
@@ -33,7 +33,7 @@ export default function Cart() {
            style={{ boxShadow: '0 4px 24px rgba(0,0,0,0.06)' }}>
         <div className="hidden sm:grid grid-cols-[80px_1fr_140px_140px_150px_44px] gap-4 px-6 py-3.5
                         text-xs font-extrabold uppercase tracking-wider text-white"
-             style={{ background: 'linear-gradient(135deg,#E91E8C,#C2177A)' }}>
+             style={{ background: 'linear-gradient(135deg,#F8C8DC,#F0A8C8)' }}>
           <span>Ảnh</span>
           <span>Sản phẩm</span>
           <span>Đơn giá</span>
