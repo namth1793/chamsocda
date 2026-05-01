@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { font-family: 'Be Vietnam Pro', sans-serif; }
+  body { background: #FDF5F8; color: #1a1a2e; }
+  h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.01em; }
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #fdf0f5; }
+::-webkit-scrollbar-thumb { background: #F8C8DC; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #F0A8C8; }
+
+/* ── Top nav link ── */
+.top-menu-link {
+  @apply px-3.5 h-11 flex items-center gap-1.5 text-sm font-semibold
+         rounded-lg transition-all duration-200 whitespace-nowrap;
+  color: #7B2D4E;
+}
+.top-menu-link:hover, .top-menu-link.active {
+  background: rgba(123,45,78,0.10);
+}
+
+/* ── Left menu link ── */
+.left-link {
+  @apply flex items-center gap-2.5 px-3 py-2 rounded-xl text-gray-600 text-sm
+         font-medium transition-all duration-200 cursor-pointer;
+}
+.left-link:hover  { background: #FEF0F6; color: #B85A82; padding-left: 1.1rem; }
+.left-link.active { background: #F8C8DC; color: #7B2D4E; padding-left: 1.1rem; font-weight: 600; }
+
+/* ── Product card ── */
+.product-card {
+  @apply bg-white rounded-2xl overflow-hidden border transition-all duration-300 cursor-pointer;
+  border-color: #F8E8F0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(248,200,220,0.55);
+  border-color: #F8C8DC;
+}
+.product-overlay {
+  @apply absolute inset-0 opacity-0 transition-opacity duration-300 flex items-end p-3;
+  background: linear-gradient(to top, rgba(184,90,130,0.78) 0%, transparent 65%);
+}
+.product-card:hover .product-overlay { @apply opacity-100; }
+
+/* ── Form input ── */
+.form-input {
+  @apply w-full px-4 py-3 border-2 rounded-xl text-sm outline-none
+         transition-all duration-200 bg-white;
+  border-color: #F0DDE8;
+  color: #1a1a2e;
+}
+.form-input::placeholder { color: #c8a8b8; }
+.form-input:focus { border-color: #F8C8DC; box-shadow: 0 0 0 3px rgba(248,200,220,0.25); }
+.form-input.error { border-color: #f43f5e; box-shadow: 0 0 0 3px rgba(244,63,94,0.09); }
+
+/* ── Buttons ── */
+.btn-primary {
+  @apply px-6 py-2.5 rounded-full font-semibold text-sm border-none
+         cursor-pointer transition-all duration-200 inline-flex items-center justify-center gap-2;
+  background: linear-gradient(135deg, #F8C8DC 0%, #F0A8C8 100%);
+  color: #7B2D4E;
+  box-shadow: 0 4px 18px rgba(248,200,220,0.55);
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px rgba(248,200,220,0.70);
+  background: linear-gradient(135deg, #F0A8C8 0%, #E890B8 100%);
+}
+.btn-primary:active { transform: translateY(0); box-shadow: none; }
+.btn-primary:disabled { opacity: 0.60; cursor: not-allowed; transform: none; box-shadow: none; }
+
+.btn-ghost {
+  @apply px-5 py-2.5 rounded-full font-semibold text-sm cursor-pointer transition-all duration-200
+         border-2 bg-white inline-flex items-center justify-center gap-2;
+  border-color: #F8C8DC;
+  color: #B85A82;
+}
+.btn-ghost:hover { background: #F8C8DC; color: #7B2D4E; border-color: #F8C8DC; }
+
+/* ── Section title ── */
+.section-title {
+  @apply text-xl font-bold text-gray-800 flex items-center gap-3 mb-6;
+}
+
+/* ── Alerts ── */
+.alert-success {
+  @apply bg-emerald-50 text-emerald-700 border-l-4 border-emerald-400 px-4 py-3 rounded-xl text-sm font-medium;
+}
+.alert-error {
+  @apply bg-rose-50 text-rose-700 border-l-4 border-rose-400 px-4 py-3 rounded-xl text-sm font-medium;
+}
+.alert-info {
+  background: #FEF0F6;
+  color: #B85A82;
+  border-left: 4px solid #F8C8DC;
+  @apply px-4 py-3 rounded-xl text-sm font-medium;
+}
+
+/* ── Badge ── */
+.badge {
+  @apply text-[10px] font-bold px-2 py-0.5 rounded-full leading-tight;
+}
+
+/* ── Animations ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-fade-up { animation: fadeInUp 0.4s ease both; }
